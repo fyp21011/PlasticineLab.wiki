@@ -1,11 +1,42 @@
 # Quick links for references
+中文：[菜鸟教程：Docker](https://www.runoob.com/docker/docker-tutorial.html)
 
+[Getting start with docker](https://www.docker.com/get-started)
+
+[Docker Documentation](https://docs.docker.com/)
+
+[GitHub Actions](https://github.com/features/actions)
 
 # Development 
 
 ## Why Using Docker
 
+为了免除各种Python和C++的依赖的复杂配置，
+以及避免共用服务器的开发者的开发环境彼此冲
+突或污染。 
+
+简化在训练机器上的部署和训练。
+
 ## Automatic Actions
+
+在以下情景会自动触发GitHub Action：
+- Pull Request到Main
+- Push了tag
+
+在Pull Request到Main分支时，GitHub Action
+会build当前的代码，试图形成一个新的docker
+image，从而作为PR的检查。如果不能成功build，则
+PR的merge会被block。
+
+在push了tag之后，GitHub Action会自动把当前的
+版本封装成一个image，推送到liuyunhao1578这个
+DockerHub空间中，以tag名作为image的tag，并更新
+latest标签，以便于持续部署（CD）。
+
+_尚未实现_
+
+在PR的时候，还会运行所有的Unit Tests，作为持续
+集成（CI）的检查的一部分。
 
 ## Development steps
 
