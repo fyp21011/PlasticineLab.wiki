@@ -1,6 +1,8 @@
 Welcome to the PlasticineLab wiki!
 
-# Before you Start
+# Brief Introduction
+
+# Before You Start
 ### Development
 
 Due to the complexity of the dependencies and the environment, we suggest you to use Docker to setup virtual
