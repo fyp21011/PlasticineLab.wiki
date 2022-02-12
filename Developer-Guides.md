@@ -76,7 +76,7 @@ _尚未实现_
 为了简化上述流程，我们准备了一系列的scripts，只要使用：
 
 ```sh
-./script/dev-develop [image-name]:[tag] [mapping path(s) ...]
+./scripts/dev-deploy [image-name]:[tag] [mapping path(s) ...]
 # [image-name]: such as the fyp21011/dev mentioned above
 # [tag]: such as the ericcsr mentioned above
 # mapping paths: the paths ON the host machine need to be mapped into the container
